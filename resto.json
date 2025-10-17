@@ -1,0 +1,442 @@
+[
+  {
+    "name": "Fitri Sea Food",
+    "type": "Restaurant",
+    "category": "Seafood",
+    "price_range": "IDR 25k and up",
+    "address": "Jalan Mekar Sari No. 1, Bekasi Jaya, East Bekasi",
+    "description": "A seafood stall offering dishes like shellfish, crab, shrimp, squid, pomfret, and kuwe fish cooked with flavorful seasonings such as Padang-style sauce. Open 16:30–23:00."
+  },
+  {
+    "name": "Pondok Bakso Super & Mie Ayam",
+    "type": "Restaurant",
+    "category": "Indonesian noodles and meatballs",
+    "price_range": "IDR 15k–23k",
+    "address": "Jalan Ir. H. Juanda No. 46B, Marga Jaya, Bekasi",
+    "description": "Serves classic bakso (meatball soup), chicken noodles, and combo bowls with simple drinks like bottled tea and sweet iced tea. Open 07:00–22:00."
+  },
+  {
+    "name": "H.E.M.A. Resto Kemang Pratama Raya",
+    "type": "Family restaurant",
+    "category": "Western and Indonesian fusion",
+    "price_range": "IDR 20k and up",
+    "address": "Jalan Kemang Pratama Raya Blok MM No. 19–20, Kemang Pratama, Bojong Rawalumbu, Bekasi",
+    "description": "Family-friendly eatery serving both Western and local dishes such as steak, pasta, fried rice with beef tongue, and rib soup. Open 10:00–20:00."
+  },
+  {
+    "name": "Gelar Waroeng",
+    "type": "Restaurant",
+    "category": "Indonesian food",
+    "price_range": "IDR 15k and up",
+    "address": "Jalan Grand Wisata Kav. 3, Lambangsari, Tambun Selatan, Bekasi",
+    "description": "A casual food court–style eatery offering Siomay, fried chicken, fried rice, noodles, and empal gentong at affordable prices. Open 11:00–21:00."
+  },
+  {
+    "name": "Warung Kue Pancong Balap",
+    "type": "Dessert stall",
+    "category": "Traditional Indonesian snacks",
+    "price_range": "IDR 7k and up",
+    "address": "Jalan Laskar Raya, Pekayon Jaya, South Bekasi",
+    "description": "Specializes in hot pancong coconut cakes with various toppings like cheese, chocolate, nuts, or pineapple. Also serves cold Ovomaltine drinks. Open 06:00–05:00."
+  },
+  {
+    "name": "Bakso Lapangan Tembak Senayan",
+    "type": "Family restaurant",
+    "category": "Indonesian and Chinese food",
+    "price_range": "IDR 31k and up",
+    "address": "Jalan A. Yani No. 5, Marga Jaya, South Bekasi",
+    "description": "Known for its warm meatball soup served with noodles, tofu, and scallions. Also offers fried rice, kwetiau, and chicken dishes. Open 10:00–21:00."
+  },
+  {
+    "name": "Ayam Goreng Nelongso",
+    "type": "Restaurant",
+    "category": "Indonesian food",
+    "price_range": "IDR 10k–17k",
+    "address": "Jalan Kopo Sayati No. 161, Sayati, Margahayu",
+    "description": "Open 24 hours, this spot offers fried and grilled chicken dishes with rice and sambal, plus its signature Mie Halu noodle with chicken floss and fried wontons."
+  },
+  {
+    "name": "Restoran Sederhana Masakan Padang",
+    "type": "Restaurant",
+    "category": "Padang (Minang) cuisine",
+    "price_range": "IDR 18k–40k",
+    "address": "Jalan Kemang Pratama Raya Blok AM No. 1B, Bojong Menteng, Rawalumbu, Bekasi",
+    "description": "Serves traditional Padang dishes such as grilled chicken, grilled mackerel, gulai tunjang, dendeng balado, and cassava leaves curry. Open 08:00–22:00."
+  },
+  {
+    "name": "Bebek Setan",
+    "type": "Restaurant",
+    "category": "Indonesian food (duck specialty)",
+    "price_range": "IDR 15k and up",
+    "address": "Jalan Boulevard Hijau, Ruko Boulevard Blok B8 No. 22, Harapan Indah, Bekasi",
+    "description": "Popular for spicy fried duck dishes with various sambal options like Sambal Setan and Sambal Mango. Also serves chicken, fish, and quail dishes, plus desserts like durian cendol. Open 09:30–21:30."
+  },
+  {
+    "name": "Bakmi Laris",
+    "type": "Restaurant",
+    "category": "Chinese-Indonesian noodles",
+    "price_range": "IDR 30k–115k",
+    "address": "Jalan Grand Wisata No. 51–52, Lambangsari, Tambun Selatan, Bekasi",
+    "description": "Specializes in wide noodles with meatballs and wontons. Also offers Penang fried noodles and Soto Betawi rice soup. Drinks include soursop juice and lemon tea. Open 08:00–21:00."
+  },
+  {
+    "name": "Martabak Kubang Hayuda Kalimalang",
+    "type": "Restaurant",
+    "category": "Minang and Indonesian snacks",
+    "price_range": "IDR 30k–80k",
+    "address": "Jalan Raya Kalimalang No. 14B, Duren Sawit, East Jakarta",
+    "description": "Famous for savory Padang-style martabak with tangy vinegar sauce. Also serves Soto Padang, fried noodles, and roti cane. Open 24 hours."
+  },
+  {
+    "name": "Gudang Rottie",
+    "type": "Bakery",
+    "category": "Breads and pastries",
+    "price_range": "IDR 7k and up",
+    "address": "Ruko Villa Jatibening Tol, Jalan Caman Raya, Pondokgede, Bekasi",
+    "description": "A local bakery offering a wide selection of freshly baked sweet and savory breads. Open 07:00–21:00."
+  },
+  {
+    "name": "Fish Streat",
+    "type": "Restaurant",
+    "category": "Seafood and Western food",
+    "price_range": "IDR 20k and up",
+    "address": "Jalan Boulevard Raya Ruko RGB No. 57–58, Jaka Setia, South Bekasi",
+    "description": "Casual seafood restaurant known for its fish and chips platters and rice bowls with fried fish, shrimp, or squid. Open 13:00–22:00."
+  },
+  {
+    "name": "Bakso Titoti",
+    "type": "Restaurant",
+    "category": "Meatball and noodle dishes",
+    "price_range": "IDR 20k–29k",
+    "address": "Jalan Ir. H. Juanda No. 110, Bekasi Jaya, East Bekasi",
+    "description": "Offers large beef meatballs, mixed noodle soup, and siomay. Also serves beef soup for a hearty meal. Open 10:00–21:00."
+  },
+  {
+    "name": "Siomay Udin Melar",
+    "type": "Street food stall",
+    "category": "Indonesian snacks",
+    "price_range": "IDR 10k–20k",
+    "address": "Marga Mulya, North Bekasi",
+    "description": "Serves traditional siomay with rich peanut sauce and iced desserts like es campur. Open 16:30–23:00."
+  },
+  {
+    "name": "Sop Janda",
+    "type": "Restaurant",
+    "category": "Indonesian soup and grilled dishes",
+    "price_range": "IDR 20k and up",
+    "address": "Jalan Raya Pekayon No. 45, Pekayon Jaya, South Bekasi",
+    "description": "Known for its signature Sop Janda (spicy beef soup) with tender ribs and meat. Also offers grilled chicken, fried fish, and sambal. Open 09:00–21:00."
+  },
+  {
+    "name": "Warung Steak ‘n Shake Bekasi",
+    "type": "Restaurant",
+    "category": "Western food and steak",
+    "price_range": "IDR 25k and up",
+    "address": "Jalan KH. Agus Salim No. 137, Bekasi Timur",
+    "description": "Affordable Western-style steakhouse serving chicken steak, beef steak, pasta, and milkshakes in a cozy family-friendly setting. Open 11:00–22:00."
+  },
+  {
+    "name": "Ayam Bakar Primarasa",
+    "type": "Restaurant",
+    "category": "Grilled chicken and Indonesian food",
+    "price_range": "IDR 20k–35k",
+    "address": "Jalan Chairil Anwar No. 20, Bekasi Timur",
+    "description": "Serves charcoal-grilled chicken marinated in sweet soy sauce, along with rice, tofu, tempeh, and spicy sambal. Open 10:00–22:00."
+  },
+  {
+    "name": "Roti Bakar 88",
+    "type": "Cafe",
+    "category": "Toast, snacks, and drinks",
+    "price_range": "IDR 10k–30k",
+    "address": "Jalan Ir. H. Juanda No. 120, Bekasi Timur",
+    "description": "Casual hangout spot offering sweet and savory toast, instant noodles, milk drinks, and coffee. Popular with students. Open 12:00–00:00."
+  },
+  {
+    "name": "Soto Tangkar Pak Kus",
+    "type": "Street food stall",
+    "category": "Traditional Indonesian soup",
+    "price_range": "IDR 15k–25k",
+    "address": "Jalan R.A. Kartini No. 5, Bekasi Timur",
+    "description": "Famous for its Soto Tangkar — a rich beef rib soup in coconut milk broth, served with rice and lime. Open 07:00–15:00."
+  },
+  {
+    "name": "Kedai Kopi Kulo Bekasi",
+    "type": "Cafe",
+    "category": "Coffee and beverages",
+    "price_range": "IDR 15k–35k",
+    "address": "Jalan Ahmad Yani No. 2, Bekasi Selatan",
+    "description": "Trendy coffee shop serving modern coffee blends like Avocatto, Es Kopi Kulo, and Gula Aren Latte, with a minimalist interior. Open 09:00–22:00."
+  },
+  {
+    "name": "Sate Taichan Goreng",
+    "type": "Street food stall",
+    "category": "Grilled skewers",
+    "price_range": "IDR 15k and up",
+    "address": "Jalan Kemang Pratama Raya, Rawalumbu, Bekasi",
+    "description": "Offers spicy grilled chicken skewers (taichan) with chili sambal, rice, and lemon slices. Available for dine-in and takeaway. Open 17:00–00:00."
+  },
+  {
+    "name": "Bakmi Golek",
+    "type": "Restaurant",
+    "category": "Noodles and Chinese-Indonesian dishes",
+    "price_range": "IDR 25k–50k",
+    "address": "Jalan Ahmad Yani No. 12, Bekasi Selatan",
+    "description": "Family-friendly noodle house serving chicken noodles, dim sum, fried rice, and seafood dishes. Open 10:00–21:30."
+  },
+  {
+    "name": "Ayam Geprek Bensu",
+    "type": "Restaurant",
+    "category": "Fried chicken and rice meals",
+    "price_range": "IDR 15k–30k",
+    "address": "Jalan Ir. H. Juanda No. 88, Bekasi Timur",
+    "description": "Popular fried chicken chain serving crispy smashed chicken with various sambal levels, rice, and iced tea. Open 10:00–22:00."
+  },
+  {
+    "name": "Bebek Kaleyo",
+    "type": "Restaurant",
+    "category": "Duck dishes and Indonesian food",
+    "price_range": "IDR 25k–60k",
+    "address": "Jalan Cut Mutia No. 17, Bekasi Timur",
+    "description": "Specializes in fried and grilled duck dishes served with sambal and rice. Also offers side dishes like tofu and tempeh. Open 10:00–21:00."
+  },
+  {
+    "name": "Sate Khas Senayan",
+    "type": "Restaurant",
+    "category": "Traditional Indonesian",
+    "price_range": "IDR 40k–100k",
+    "address": "Summarecon Mall Bekasi, Ground Floor, Bekasi Utara",
+    "description": "Upscale Indonesian restaurant serving satay, gado-gado, oxtail soup, and other authentic dishes in a comfortable modern setting. Open 10:00–22:00."
+  },
+  {
+    "name": "Abuba Steak",
+    "type": "Restaurant",
+    "category": "Western steakhouse",
+    "price_range": "IDR 50k–120k",
+    "address": "Jalan Ahmad Yani No. 1, Bekasi Selatan",
+    "description": "Popular local steak chain offering chicken, beef, and sirloin steak with fries and vegetables. Casual and family-friendly atmosphere. Open 11:00–22:00."
+  },
+  {
+    "name": "Warung Tekko",
+    "type": "Restaurant",
+    "category": "Indonesian comfort food",
+    "price_range": "IDR 25k–70k",
+    "address": "Revo Town, Jalan Ahmad Yani, Bekasi Selatan",
+    "description": "Serves authentic Indonesian dishes like oxtail soup, fried duck, ribs with spicy sambal, and iced drinks. Open 10:00–22:00."
+  },
+  {
+    "name": "Bakso Lapangan Tembak Senayan",
+    "type": "Restaurant",
+    "category": "Meatballs and noodles",
+    "price_range": "IDR 25k–60k",
+    "address": "Grand Metropolitan Mall, Ground Floor, Bekasi Selatan",
+    "description": "Famous for its flavorful meatball soup served with noodles, tofu, and vegetables. Clean and family-oriented dining space. Open 10:00–22:00."
+  },
+  {
+    "name": "Gubug Makan Mang Engking",
+    "type": "Restaurant",
+    "category": "Sundanese traditional food",
+    "price_range": "IDR 40k–100k",
+    "address": "Jalan Raya Transyogi KM 2, Bekasi Timur",
+    "description": "Features traditional Sundanese cuisine with freshwater fish, grilled chicken, and shrimp dishes served in bamboo huts over ponds. Open 10:00–21:00."
+  },
+  {
+    "name": "RM Padang Sederhana",
+    "type": "Restaurant",
+    "category": "Padang food",
+    "price_range": "IDR 20k–60k",
+    "address": "Jalan Ir. H. Juanda No. 100, Bekasi Timur",
+    "description": "Offers classic Padang specialties like rendang, fried chicken, cassava leaves, and spicy sambal ijo. Open 09:00–21:00."
+  },
+  {
+    "name": "Hoka Hoka Bento",
+    "type": "Restaurant",
+    "category": "Japanese fast food",
+    "price_range": "IDR 25k–70k",
+    "address": "Metropolitan Mall, Bekasi Selatan",
+    "description": "Japanese-style fast food chain offering teriyaki chicken, beef yakiniku, and rice sets with miso soup. Open 10:00–22:00."
+  },
+  {
+    "name": "Solaria",
+    "type": "Restaurant",
+    "category": "Indonesian and Asian food",
+    "price_range": "IDR 25k–70k",
+    "address": "Summarecon Mall Bekasi, 2nd Floor, Bekasi Utara",
+    "description": "Family restaurant serving a mix of Indonesian, Chinese, and Western-style dishes such as fried noodles, rice sets, and pasta. Open 10:00–22:00."
+  },
+  {
+    "name": "Bumbu Desa",
+    "type": "Restaurant",
+    "category": "Sundanese food",
+    "price_range": "IDR 30k–80k",
+    "address": "Mega Bekasi Hypermall, Bekasi Selatan",
+    "description": "Authentic Sundanese buffet-style restaurant offering grilled fish, fried chicken, and fresh vegetables with sambal. Open 10:00–22:00."
+  },
+  {
+    "name": "Raa Cha Suki & BBQ",
+    "type": "Restaurant",
+    "category": "Thai-Japanese BBQ and hotpot",
+    "price_range": "IDR 50k–120k",
+    "address": "Summarecon Mall Bekasi, 2nd Floor, Bekasi Utara",
+    "description": "Offers sukiyaki and BBQ with customizable ingredients and sauces in a modern self-service setup. Open 10:00–22:00."
+  },
+  {
+    "name": "Shabu Hachi",
+    "type": "Restaurant",
+    "category": "Japanese hotpot and grill buffet",
+    "price_range": "IDR 100k–200k",
+    "address": "Summarecon Mall Bekasi, 3rd Floor, Bekasi Utara",
+    "description": "All-you-can-eat restaurant offering shabu-shabu and grill with various meats, seafood, and vegetables. Modern setting ideal for groups. Open 10:00–22:00."
+  },
+  {
+    "name": "Sushi Tei",
+    "type": "Restaurant",
+    "category": "Japanese food and sushi",
+    "price_range": "IDR 60k–150k",
+    "address": "Summarecon Mall Bekasi, Ground Floor, Bekasi Utara",
+    "description": "Renowned sushi chain serving premium sushi, sashimi, and Japanese dishes in a minimalist, elegant atmosphere. Open 10:00–22:00."
+  },
+  {
+    "name": "Pizza Hut",
+    "type": "Restaurant",
+    "category": "Western fast food",
+    "price_range": "IDR 40k–100k",
+    "address": "Jalan Ahmad Yani No. 8, Bekasi Selatan",
+    "description": "Well-known pizza chain offering a wide range of pizzas, pasta, and side dishes for dine-in, delivery, or takeaway. Open 10:00–22:00."
+  },
+  {
+    "name": "McDonald's",
+    "type": "Fast food restaurant",
+    "category": "Burgers and fried chicken",
+    "price_range": "IDR 25k–70k",
+    "address": "Jalan Ir. H. Juanda No. 5, Bekasi Timur",
+    "description": "International fast-food chain serving burgers, fried chicken, fries, and desserts with dine-in and drive-thru options. Open 24 hours."
+  },
+  {
+    "name": "KFC",
+    "type": "Fast food restaurant",
+    "category": "Fried chicken",
+    "price_range": "IDR 25k–70k",
+    "address": "Jalan Ahmad Yani No. 10, Bekasi Selatan",
+    "description": "Famous for its crispy fried chicken, rice meals, burgers, and beverages. Offers dine-in, delivery, and takeout. Open 07:00–22:00."
+  },
+  {
+    "name": "Richeese Factory",
+    "type": "Fast food restaurant",
+    "category": "Cheese-flavored fried chicken",
+    "price_range": "IDR 30k–80k",
+    "address": "Revo Town, Bekasi Selatan",
+    "description": "Modern fast-food chain offering spicy fried chicken served with cheese sauce, french fries, and soft drinks. Open 10:00–22:00."
+  },
+  {
+    "name": "Excelso",
+    "type": "Cafe",
+    "category": "Coffee and light meals",
+    "price_range": "IDR 40k–100k",
+    "address": "Mega Bekasi Hypermall, Ground Floor, Bekasi Selatan",
+    "description": "Local coffee shop chain serving espresso-based drinks, pasta, sandwiches, and desserts in a cozy setting. Open 10:00–22:00."
+  },
+  {
+    "name": "Starbucks",
+    "type": "Cafe",
+    "category": "Coffee and pastries",
+    "price_range": "IDR 40k–120k",
+    "address": "Summarecon Mall Bekasi, Bekasi Utara",
+    "description": "Global coffeehouse offering espresso drinks, teas, pastries, and light meals with a relaxed environment. Open 07:00–22:00."
+  },
+  {
+    "name": "Baskin Robbins",
+    "type": "Dessert shop",
+    "category": "Ice cream and desserts",
+    "price_range": "IDR 30k–80k",
+    "address": "Summarecon Mall Bekasi, Ground Floor, Bekasi Utara",
+    "description": "International ice cream chain offering a wide selection of flavors, sundaes, and shakes. Open 10:00–22:00."
+  },
+  {
+    "name": "J.CO Donuts & Coffee",
+    "type": "Cafe",
+    "category": "Donuts, coffee, and desserts",
+    "price_range": "IDR 25k–80k",
+    "address": "Metropolitan Mall, Bekasi Selatan",
+    "description": "Popular local brand serving donuts, coffee, and frozen yogurt in a bright, modern cafe setting. Open 10:00–22:00."
+  },
+  {
+    "name": "Steak Pak Boy",
+    "type": "Restaurant",
+    "category": "Western steakhouse",
+    "price_range": "IDR 35k–88k",
+    "address": "Jalan Lawu No. A No. 99, Bekasi",
+    "description": "Casual steakhouse offering affordable yet quality meltique beef cuts including sirloin and tenderloin. Popular combo package 'Kumpul Kebo' includes 2 sirloin, 1 tenderloin, 1 chicken grill, and 1 crispy chicken, served with fries, salad, and three types of sauces."
+  },
+  {
+    "name": "Bakso Rusuk Samanhudi",
+    "type": "Restaurant",
+    "category": "Meatball soup and Indonesian food",
+    "price_range": "IDR 12k and up",
+    "address": "Ruko Grand Galaxy City, Blok RGA No. 32, Jl. Boulevard Raya Barat, Bekasi Selatan, Bekasi",
+    "description": "Specializes in flavorful meatball soup with various options including tendon, cheese, spicy, and granade meatballs, served with noodles and ribs in a light savory broth."
+  },
+  {
+    "name": "Warung Makan Mbok Centil",
+    "type": "Restaurant",
+    "category": "Indonesian food and penyetan",
+    "price_range": "IDR 20k and up",
+    "address": "Ruko RGA 60 Grand Galaxy City, Bekasi",
+    "description": "Famous for crispy fried chicken and penyetan dishes such as smashed beef ribs and fried free-range chicken with serundeng. Also serves fried rice and noodles. Open 10:30–22:30."
+  },
+  {
+    "name": "Kedai Torang",
+    "type": "Restaurant",
+    "category": "Manadonese and Indonesian food",
+    "price_range": "IDR 11k and up",
+    "address": "Ruko Grand Galaxy City Blok RGG, Jl. Boulevard Raya No.15, Jakasetia, Bekasi Selatan, Bekasi",
+    "description": "Manadonese restaurant serving Bubur Manado, yellow rice, and local comfort foods like Indomie, toast, and fried rice. Wide beverage selection with coffee, juices, and desserts. Open 24 hours."
+  },
+  {
+    "name": "Fish Street",
+    "type": "Restaurant",
+    "category": "Seafood and fish & chips",
+    "price_range": "IDR 30k–80k",
+    "address": "Ruko Grand Galaxy City, Blok RGB No. 20–21, Jl. Boulevard Raya Timur, Bekasi Selatan, Bekasi",
+    "description": "Specializes in fish and chips with signature menu 'Fish Blanket Cheese and Chips', featuring battered fried fish topped with cheese and tartar sauce. Offers various sauce options."
+  },
+  {
+    "name": "NomiNomi Delight",
+    "type": "Restaurant",
+    "category": "Japanese ramen and rice bowls",
+    "price_range": "IDR 20k and up",
+    "address": "Ruko Grand Galaxy City, Blok RSO A No. 7–8, Jl. Boulevard Raya Barat, Bekasi Selatan, Bekasi",
+    "description": "Japanese eatery known for its flavorful Black Ramen with flat chewy noodles and rich broth. Other menu items include Chicken Katsu Ramen, Katsu Curry Rice, and rice bowls."
+  },
+  {
+    "name": "Kita Steamboat & Yakiniku",
+    "type": "Restaurant",
+    "category": "Japanese and Korean-style hotpot & grill",
+    "price_range": "IDR 70k–75k",
+    "address": "Ruko Grand Galaxy City, Blok RGA No. 59, Jl. Boulevard Raya Barat, Bekasi Selatan, Bekasi",
+    "description": "Offers affordable steamboat and yakiniku packages with ingredients such as beef, chicken, fish rolls, meatballs, and shrimp. Steamboat available with special tom yum broth."
+  },
+  {
+    "name": "Double U Steak by Chef Widhi",
+    "type": "Restaurant",
+    "category": "Western steakhouse",
+    "price_range": "IDR 60k–150k",
+    "address": "Jl. Wijaya Kusuma A1 No. 183, Grand Galaxy City, Bekasi Selatan, Bekasi",
+    "description": "Elegant steak restaurant with premium-quality dishes such as Roasted Australian Beef Rib Eye. Offers a comfortable dining atmosphere and signature sauces."
+  },
+  {
+    "name": "Almaz Fried Chicken",
+    "type": "Restaurant",
+    "category": "Middle Eastern-style fried chicken",
+    "price_range": "IDR 20k and up",
+    "address": "Jl. Taman Aster Raya Blok P1/22A Grand Galaxy City, Jakasetia, Bekasi Selatan, Bekasi",
+    "description": "Serves Saudi Arabian–inspired fried chicken seasoned with special Middle Eastern spices. Available with plain rice, kebuli rice, or fries. Also offers chicken burgers with cheese."
+  },
+  {
+    "name": "Kozi Coffee",
+    "type": "Cafe",
+    "category": "Coffee and fusion dishes",
+    "price_range": "IDR 30k–100k",
+    "address": "Jl. Boulevard Raya Barat No. 19, Grand Galaxy City, Bekasi Selatan, Bekasi",
+    "description": "Modern coffee shop serving unique dishes like Salmon Ochazuke — rice, egg, and salmon topped with green tea broth. Also offers Indonesian rice bowls and specialty coffee drinks."
+  }
+]

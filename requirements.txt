@@ -1,0 +1,6 @@
+streamlit
+openai
+scikit-learn
+python-dotenv
+numpy
+faiss-cpu
