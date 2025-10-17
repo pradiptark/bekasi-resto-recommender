@@ -7,7 +7,7 @@ load_dotenv()
 
 st.set_page_config(page_title="Bekasi Restaurant Recommender")
 
-st.title("🍜 What's Yummy Bekasy?")
+st.title("🍜 What's Yummy, Bekasy?")
 st.markdown("Ask about good places to eat in our beloved planet!")
 
 # Load data
@@ -21,7 +21,9 @@ for role, text in st.session_state.history:
     st.chat_message(role).write(text)
 
 if prompt := st.chat_input("Ask for restaurant recommendations..."):
+    st.chat_message("user").write(prompt)
     st.session_state.history.append(("user", prompt))
+
     with st.chat_message("assistant"):
         with st.spinner("Thinking..."):
             reply = agent.generate_reply(prompt)

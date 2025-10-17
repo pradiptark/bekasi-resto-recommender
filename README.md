@@ -1,10 +1,13 @@
-# 🍜 Restaurant Recommendation Chatbot
+# 🍜 Bekasi Restaurant Recommender
+
+### **👉 [Try it on Streamlit](https://bekasi-resto-recommender.streamlit.app)**
 
 An AI chatbot that recommends restaurants using **RAG (Retrieval-Augmented Generation)**. Built with **Streamlit**, **FAISS**, and **OpenAI embeddings**.  
 You can ask things like:  
 > “Top 3 restaurants in Bekasi”  
 > “Affordable cafes open until midnight”  
-> “I kinda want some seafood rn”
+> “I'm craving for anything spicy rn”  
+> “Any info on noodles?”
 
 ---
 
