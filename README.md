@@ -22,7 +22,6 @@ You can ask things like:
 - **Streamlit** — UI  
 - **OpenAI** — embeddings + GPT  
 - **FAISS** — vector search  
-- **Pandas** — CSV handling  
 
 ---
 
@@ -40,4 +39,5 @@ OPENAI_API_KEY=your_openai_api_key
 ### Then run:
 ```bash
 streamlit run app.py
+
 ```
